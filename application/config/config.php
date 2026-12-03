@@ -34,7 +34,7 @@ $config['cache_query_string'] = FALSE;
 | Encryption Key - WAJIB diganti saat deploy produksi
 |--------------------------------------------------------------------------
 */
-$config['encryption_key'] = 'ubah-string-rahasia-ini-pada-produksi-32chars';
+$config['encryption_key'] = '';
 
 $config['global_xss_filtering'] = FALSE;
 $config['csrf_protection'] = TRUE;
